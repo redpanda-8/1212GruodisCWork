@@ -1,0 +1,34 @@
+Sukurkite knygų katalogo sistemą naudojant klases, paveldėjimą ir objektus.
+
+-- Klasė Book, kuri turi:
+Properties:
+- title – knygos pavadinimas
+- author – autorius
+- year – išleidimo metai
+
+Methods:
+-- getSummary() – grąžina tekstą: "Title by Author (Year)"
+-------------------------------------------------------------
+-- Klasė EBook (paveldėjimas), kuri:
+- paveldi klasę Book
+- turi papildomą property: fileSize (MB)
+- perrašo metodą getSummary(), kad būtų įtrauktas failo dydis
+
+-- Klasė Catalog, kuri:
+Properties:
+- name – katalogo pavadinimas
+- books – masyvas knygoms saugoti
+
+Methods:
+-- addBook(book) – prideda knygą į katalogą
+-- removeBook(title) – pašalina knygą pagal pavadinimą
+-- listBooks() – išveda visas knygas kataloge
+-- findBook(title) – randa knygą pagal pavadinimą
+
+Objektų kūrimas
+- Sukurkite knygų katalogą
+Pridėkite bent:
+- 1 paprastą knygą (Book)
+- 1 elektroninę knygą (EBook)
+
+Iškvieskite visus katalogo metodus

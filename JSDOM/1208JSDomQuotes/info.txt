@@ -1,0 +1,60 @@
+Citatų karuselė (JS DOM + Bootstrap)
+
+Sukurkite nedidelę „vieno puslapio“ aplikaciją, kuri: Naudodama fetch API atsisiunčia citatas iš: https://dummyjson.com/quotes
+Naudodama DOM API (vanilla JS, be framework’ų) sukuria ir užpildo Bootstrap karuselės komponentą taip, kad:
+- būtų atvaizduojama po vieną citatą vienu metu;
+- vartotojas galėtų spausti kairę / dešinę rodyklę ir perjungti citatas;
+- kiekviename slanke (slide) matytųsi: citatos tekstas, citatos autorius.
+
+Techniniai reikalavimai:
+- JavaScript rašykite atskirame faile, pavyzdžiui: script.js. Naudokite tik gryną JavaScript: be jokių JS framework’ų (React, Vue, Angular, ir pan.), be jokių papildomų bibliotekų (jQuery, ir pan.).
+- DOM keitimui naudokite document.querySelector, createElement, appendChild, classList ir pan.
+- Duomenų atsisiuntimui naudokite fetch + async/await (arba .then grandinę).
+- Karuselės struktūra turi būti paremta oficialiu Bootstrap Carousel komponentu (HTML struktūra + klasės, data-bs- atributai).
+- Jeigu duomenų dar nėra (kol vyksta užkrova), puslapyje turi būti matomas „Kraunama…“ pranešimas arba „loading“ indikatorius.
+
+Puslapio veikimas:
+Atidarius puslapį:
+- Parodomas „kraunama“ tekstas (ar paprastas indikatorius).
+- JS kodas su fetch atsisiunčia citatų sąrašą.
+- Pagal gautus duomenis dinamiškai sukuriami karuselės slide’ai:  pirmas slide’as turi turėti klasę active;  kiti – be active.
+- Užpildomos karuselės rodyklės (next/prev), kad būtų galima pereiti prie kitos citatos.
+
+Vartotojas gali:
+- spausti „ankstesnė“ (prev) ir „kita“ (next) rodykles,
+- matyti vis skirtingas citatas.
+
+Papildomi (nebūtini, bet vertinami) patobulinimai:
+- Pridėkite automatinį karuselės slinkimą kas kelias sekundes.
+- Atvaizduokite bendrą citatų skaičių (pvz. „Citata 3 iš 30“).
+- Įdėkite klaidų apdorojimą: jei nepavyksta atsisiųsti citatų, parodomas aiškus klaidos pranešimas vartotojui.
+______________________________________________________________________________________________________________________________________________________________________
+
+Širdelės ikona prie kiekvienos citatos:
+- Po kiekviena karuselėje rodoma citata turi būti širdelės ikona (pvz. „♥“ arba Bootstrap ikonėlė).
+- Pradinė būsena: širdelė be fono (pvz. tik kontūras, pilkas tekstas, be užpildo).
+- Paspaudus širdelę: širdelė turi pasikeisti į „aktyvią“ būseną – su fonu (pvz. raudonas fonas / spalva / užpildytas simbolis);
+- atitinkama citata turi būti išsaugota kaip mėgstama.
+
+Pakartotinai paspaudus širdelę galima:
+arba palikti tik „pridėjimą“ (tik į vieną pusę),
+arba (geresnis variantas) naudoti kaip perjungėją:
+- paspaudus dar kartą – širdelė grįžta į neaktyvią būseną, o citata pašalinama iš mėgstamų sąrašo.
+
+Mėgstamų citatų saugojimas:
+- Mėgstamas citatas saugokite JavaScript masyve (pvz. favorites).
+- Kiekvienai išsaugotai citatai saugokite bent: citatos tekstą, autorių, (nebūtina, bet naudinga) citatos id iš API.
+
+Mygtukas „Mėgstamos“:
+- Puslapyje turi būti atskiras mygtukas pavadinimu „Mėgstamos“.
+- Paspaudus šį mygtuką: turi būti išvedamas išsaugotų (mėgstamų) citatų sąrašas.
+
+Kaip išvedate sąrašą – jūsų sprendimas, pvz.:
+- atskirame bloke po karusele (paprastas <ul>/<li> sąrašas),
+* modalyje (Bootstrap modal),
+* atskiroje kortelėje šalia karuselės.
+
+Elgesio detalės (rekomendacijos):
+Jei mėgstamų citatų nėra, paspaudus „Mėgstamos“ vietoj sąrašo parodykite tekstą, pvz. „Kol kas neturite mėgstamų citatų.“
+Užtikrinkite, kad ta pati citata nebūtų įtraukiama į mėgstamų sąrašą dublikatų pavidalu (naudokite id tikrinimui).
+(Papildomas pliusas) Išsaugokite mėgstamas citatas localStorage, kad atnaujinus puslapį naudotojo mėgstamos citatos liktų išsaugotos.

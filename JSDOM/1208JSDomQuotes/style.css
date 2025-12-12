@@ -1,0 +1,18 @@
+body{
+  font-family: "Inter", sans-serif;
+  font-style: italic;
+  background-image: url("https://img.le-dictionnaire.com/nature-verte.jpg");
+  background-repeat: no-repeat;
+}
+/* 
+.heart-icon {
+    background: none;
+    border: none;
+    color: gray;
+    font-size: 2em;
+    cursor: pointer;
+}
+ 
+.heart-icon.active {
+    color: red;
+} */
